@@ -1,0 +1,74 @@
+{
+  "firered/cmvn.ark": {
+    "sha256": "c87f6f13edf0f0ec7535ddfc9cc3387d9268cb234b70182d566c5e2edf3ca473",
+    "url": "https://raw.githubusercontent.com/FireRedTeam/FireRedVAD/c30ec49e8cc69642b0ee65362eba11b9d11c6e54/pretrained_models/onnx_models/cmvn.ark"
+  },
+  "firered/fireredvad/core/audio_feat.py": {
+    "sha256": "4c156976a7f3ffe26ec669022516028fd59978c685922a5a26ccf4fe72307960",
+    "url": "https://raw.githubusercontent.com/FireRedTeam/FireRedVAD/c30ec49e8cc69642b0ee65362eba11b9d11c6e54/fireredvad/core/audio_feat.py"
+  },
+  "firered/fireredvad/core/constants.py": {
+    "sha256": "606264135225c00e8c27f189742f82d60744b646637d161c0b3c67090f32364a",
+    "url": "https://raw.githubusercontent.com/FireRedTeam/FireRedVAD/c30ec49e8cc69642b0ee65362eba11b9d11c6e54/fireredvad/core/constants.py"
+  },
+  "firered/fireredvad/core/vad_postprocessor.py": {
+    "sha256": "a36e9b33f2b21706519631776bcd8d7369b2ea871610dfd60383a829b632b539",
+    "url": "https://raw.githubusercontent.com/FireRedTeam/FireRedVAD/c30ec49e8cc69642b0ee65362eba11b9d11c6e54/fireredvad/core/vad_postprocessor.py"
+  },
+  "firered/fireredvad_vad.onnx": {
+    "sha256": "a226e68e695548754a9ab5480a55bbcb8522aa69111cb97e4f093ddce63ad5dc",
+    "url": "https://raw.githubusercontent.com/FireRedTeam/FireRedVAD/c30ec49e8cc69642b0ee65362eba11b9d11c6e54/pretrained_models/onnx_models/fireredvad_vad.onnx"
+  },
+  "gigaam/config.json": {
+    "sha256": "02361ba9cafd6c3ec66fcdd73494c3b562a60eb2a2d1b13f3cb04ae440d93e52",
+    "url": "https://huggingface.co/ai-sage/GigaAM-v3/resolve/ec1dc1f01d0d627ab2c0d3acc1e235702300d95e/config.json"
+  },
+  "gigaam/modeling_gigaam.py": {
+    "sha256": "269be43b635b1e510115baa2a843c5cbaa052e8adf0be30dc133a2ba5b5f2d86",
+    "url": "https://huggingface.co/ai-sage/GigaAM-v3/resolve/ec1dc1f01d0d627ab2c0d3acc1e235702300d95e/modeling_gigaam.py"
+  },
+  "gigaam/pytorch_model.bin": {
+    "sha256": "afc6dcbae8320ea56f2cddebc0f13fbf62c9d59b6ddcad899782623c8610826a",
+    "url": "https://huggingface.co/ai-sage/GigaAM-v3/resolve/ec1dc1f01d0d627ab2c0d3acc1e235702300d95e/pytorch_model.bin"
+  },
+  "gigaam/tokenizer.model": {
+    "sha256": "828c12c991019eef952a960661f25a92d6ad279591e2ea466b4aeddf1d20a18a",
+    "url": "https://huggingface.co/ai-sage/GigaAM-v3/resolve/ec1dc1f01d0d627ab2c0d3acc1e235702300d95e/tokenizer.model"
+  },
+  "marble/frame_vad_multilingual_marblenet_v2.0.nemo": {
+    "sha256": "84bda37e925ac6fd740c2ced55642cb79f94f81348e1fa0db992ca50d4b09706",
+    "url": "https://huggingface.co/nvidia/Frame_VAD_Multilingual_MarbleNet_v2.0/resolve/9d25eb877d9edab5101ccc843edd04787a6c72c4/frame_vad_multilingual_marblenet_v2.0.nemo"
+  },
+  "marble/frame_vad_multilingual_marblenet_v2.0.onnx": {
+    "sha256": "d6baffc4b6e61294a8d79cea000c4db1f6fe35d88a38b51b947b2c8058c3a240",
+    "url": "https://huggingface.co/sauropod/Frame_VAD_Multilingual_MarbleNet_v2.0/resolve/41d67eaaf4e91e206047793418eff42b5b1fc59e/frame_vad_multilingual_marblenet_v2.0.onnx"
+  },
+  "marble/preprocessor.onnx": {
+    "sha256": "b514e80f58b7135db370cade14a72def38ff3e2fd2e3ca9c0d23d845cbd2408e",
+    "url": "https://huggingface.co/sauropod/Frame_VAD_Multilingual_MarbleNet_v2.0/resolve/41d67eaaf4e91e206047793418eff42b5b1fc59e/preprocessor.onnx"
+  },
+  "tone/kenlm.bin": {
+    "sha256": "8c31a489a51a6e9236112dacb6bed12f45e8df734057615fa6bf220a5a769a1d",
+    "url": "https://huggingface.co/t-tech/T-one/resolve/106f3b0b32a9e107eb613312e4ebc61ff3d53926/kenlm.bin"
+  },
+  "tone/model.onnx": {
+    "sha256": "707e4a282d5036304a0b8603ad83945840c3075f53c49911ef88c19bcc5a7d52",
+    "url": "https://huggingface.co/t-tech/T-one/resolve/106f3b0b32a9e107eb613312e4ebc61ff3d53926/model.onnx"
+  },
+  "tone/source.tar.gz": {
+    "sha256": "771a91608873daf0a7cb68f8fdc3dbb9bc029f2e14d3eea0985968f527d70f69",
+    "url": "https://codeload.github.com/voicekit-team/T-one/tar.gz/3c5b6c015038173840e62cea99e10cdb1c759116"
+  },
+  "vosk/vosk-model-ru-0.42.zip": {
+    "sha256": "00eb9e5ed8230492da1acf702cd3548e1282256a5fdde8f188253e77217e9429",
+    "url": "https://alphacephei.com/vosk/models/vosk-model-ru-0.42.zip"
+  },
+  "whisper/ggml-large-v3.bin": {
+    "sha256": "64d182b440b98d5203c4f9bd541544d84c605196c4f7b845dfa11fb23594d1e2",
+    "url": "https://huggingface.co/ggerganov/whisper.cpp/resolve/5359861c739e955e79d9a303bcbc70fb988958b1/ggml-large-v3.bin"
+  },
+  "whisper/source.tar.gz": {
+    "sha256": "645445da884df6dbd52b30f82d7be7c01d1767c938714e477e786b88d529e9f4",
+    "url": "https://codeload.github.com/ggml-org/whisper.cpp/tar.gz/d1be6fde11ac6e0407606b4e42fe72d34add8037"
+  }
+}

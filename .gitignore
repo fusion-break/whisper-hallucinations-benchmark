@@ -1,0 +1,11 @@
+/.venv/
+/work/
+__pycache__/
+*.py[cod]
+.DS_Store
+.ruff_cache/
+.pytest_cache/
+!/data/
+!/data/**
+!/reference/
+!/reference/**
